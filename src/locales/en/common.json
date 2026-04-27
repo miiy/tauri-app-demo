@@ -1,0 +1,12 @@
+{
+  "loading": "Loading...",
+  "notSet": "Not set",
+  "settings": "Settings",
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "label": "Theme",
+    "toggle": "Toggle theme"
+  }
+}

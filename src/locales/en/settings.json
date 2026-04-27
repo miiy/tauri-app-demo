@@ -1,0 +1,12 @@
+{
+  "title": "Settings",
+  "description": "Specify a fixed directory for the \"Move to Trash\" action. When you click the button on the File Analysis page, files will be moved here.",
+  "trashFolderLabel": "Trash Folder",
+  "trashFolderNotSet": "Not set",
+  "selectFolder": "Select Folder",
+  "selecting": "Selecting...",
+  "clear": "Clear",
+  "folderUpdated": "Trash folder updated.",
+  "folderCleared": "Trash folder cleared.",
+  "selectFailed": "Failed to select trash folder."
+}

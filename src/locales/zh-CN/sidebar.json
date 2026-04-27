@@ -1,0 +1,11 @@
+{
+  "appTitle": "Tauri App",
+  "appSubtitle": "导航",
+  "pagesGroup": "页面",
+  "nav": {
+    "home": "首页",
+    "fileAnalysis": "文件分析",
+    "settings": "设置",
+    "about": "关于"
+  }
+}

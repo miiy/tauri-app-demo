@@ -1,0 +1,29 @@
+{
+  "dropZone": {
+    "prompt": "Drag files or folders here",
+    "active": "Release to start analysis"
+  },
+  "pathLabel": "Path:",
+  "trashFolderLabel": "Trash folder:",
+  "trashFolderNotSet": "Not set. Please go to Settings to select a folder.",
+  "settingsButton": "Settings",
+  "moveToTrashButton": "Move to Trash",
+  "moving": "Moving...",
+  "analyzing": "Analyzing...",
+  "analysisFailed": "File analysis failed.",
+  "moveFailed": "Failed to move to trash.",
+  "movedToTrash": "Moved to trash: {{count}} item(s).",
+  "emptyState": "Analysis results will appear here after you drag in files or folders.",
+  "kind": {
+    "directory": "Directory",
+    "file": "File",
+    "other": "Other"
+  },
+  "results": {
+    "extension": "Extension",
+    "itemCount": "Items",
+    "size": "Size",
+    "parentDirectory": "Parent directory",
+    "modifiedTime": "Modified time"
+  }
+}

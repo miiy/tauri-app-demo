@@ -1,0 +1,12 @@
+{
+  "loading": "读取中...",
+  "notSet": "未设置",
+  "settings": "设置",
+  "theme": {
+    "light": "浅色",
+    "dark": "深色",
+    "system": "跟随系统",
+    "label": "主题",
+    "toggle": "切换主题"
+  }
+}

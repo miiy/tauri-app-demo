@@ -1,0 +1,29 @@
+{
+  "dropZone": {
+    "prompt": "将文件或文件夹拖到这里",
+    "active": "松开即可开始分析"
+  },
+  "pathLabel": "路径：",
+  "trashFolderLabel": "垃圾箱目录：",
+  "trashFolderNotSet": "未设置，请先到设置页选择文件夹。",
+  "settingsButton": "设置",
+  "moveToTrashButton": "移到垃圾箱",
+  "moving": "移入中...",
+  "analyzing": "分析中...",
+  "analysisFailed": "文件分析失败。",
+  "moveFailed": "移到垃圾箱失败。",
+  "movedToTrash": "已移到垃圾箱：{{count}} 项。",
+  "emptyState": "拖入文件或文件夹后，这里会显示分析结果。",
+  "kind": {
+    "directory": "文件夹",
+    "file": "文件",
+    "other": "其他"
+  },
+  "results": {
+    "extension": "扩展名",
+    "itemCount": "目录项数",
+    "size": "大小",
+    "parentDirectory": "上级目录",
+    "modifiedTime": "修改时间"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "appTitle": "Tauri App",
+  "appSubtitle": "Navigation",
+  "pagesGroup": "Pages",
+  "nav": {
+    "home": "Home",
+    "fileAnalysis": "File Analysis",
+    "settings": "Settings",
+    "about": "About"
+  }
+}

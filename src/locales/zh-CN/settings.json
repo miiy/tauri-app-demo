@@ -1,0 +1,12 @@
+{
+  "title": "设置",
+  "description": "为「移到垃圾箱」动作指定一个固定目录。后续在文件分析页点击按钮时，文件会被移动到这里。",
+  "trashFolderLabel": "垃圾箱目录",
+  "trashFolderNotSet": "未设置",
+  "selectFolder": "选择文件夹",
+  "selecting": "选择中...",
+  "clear": "清空",
+  "folderUpdated": "垃圾箱目录已更新。",
+  "folderCleared": "垃圾箱目录已清空。",
+  "selectFailed": "选择垃圾箱目录失败。"
+}
